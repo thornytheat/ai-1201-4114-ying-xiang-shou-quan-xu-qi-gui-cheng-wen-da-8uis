@@ -8,6 +8,8 @@
 
 输出结果包含判定时刻、发布版、当前生效版、状态、候选脱落原因与结果凭据。每个 `license_section` 都指向明确的行版本。业务测量字段可随记录携带 `duration_months`、`allowed_copies`、`contract_use_pct`、`renewal_review_days`。额外计算值 `monthly_copy_allowance` 的单位是 `copies/month`，并注明规则版本和参与计算的观察批次。
 
+作品编号问答按 `asset_reference` 限定同一影像后，`renewal_cites.package_resolution` 把通过召回、资格、证据闸门的条款按「作品 × 合同（`agreement`）」组成证据包：期限（`duration`）与署名（`credit`，可用 `options.required_clause_families` 或规则 `clause_family_terms` 调整所需族，默认二者）必须来自同一份已签合同。仅一份证据包齐全时 `contract_resolution.status=direct-answer` 且 `state=license-cited`；同一作品有两份及以上完整合同（即使署名冲突）时 fail-closed 为 `contract-number-required`（`state=ask-rights-team`，原因 `ambiguous-agreement`，附注 `ask-for-agreement-reference`，`conflicts` 列出各合同引文），请求带 `options.agreement` 可补号并只答该合同；无完整包为 `contract-evidence-incomplete`。追问在 `followup_ttl` 内且每条原引文行版本与原文仍核验通过时，自动锁定原回执的 `agreement` 沿用原合同；超期或引文失效返回 `conversation-not-continued` 并交回授权组。端到端演练见 `scenarios/`。
+
 搜索尽量使用发布版与请求时刻确定的输入。相同请求标识携带不同内容或跨当前版本重放时返回 409。分页游标随目录版本失效。问答引用以 Unicode 字符位置切取原文。
 
 ## 发布与查询状态

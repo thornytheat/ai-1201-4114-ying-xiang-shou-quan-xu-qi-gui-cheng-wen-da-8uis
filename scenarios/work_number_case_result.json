@@ -1,0 +1,1065 @@
+{
+  "t0": 1796100000,
+  "followup_ttl_seconds": 900,
+  "summary": [
+    {
+      "phase": "A 单一完整合同",
+      "state": "license-cited",
+      "verdict": "direct-answer",
+      "conclusion": "期限与署名均引自 CT-NEW-MASTER，直接答"
+    },
+    {
+      "phase": "B 时限内追问",
+      "state": "license-cited",
+      "verdict": "direct-answer",
+      "conclusion": "原引文有效，沿用 CT-NEW-MASTER"
+    },
+    {
+      "phase": "C 超期追问",
+      "state": "ask-rights-team",
+      "verdict": "conversation-not-continued",
+      "conclusion": "超过 900s TTL，拒绝承接并引导重新查询"
+    },
+    {
+      "phase": "D 引文失效追问",
+      "state": "ask-rights-team",
+      "verdict": "conversation-not-continued",
+      "conclusion": "原行版本/引文已换版，拒绝承接"
+    },
+    {
+      "phase": "E 两份完整合同",
+      "state": "ask-rights-team",
+      "verdict": "contract-number-required",
+      "conclusion": "旧附约署名与新主合同冲突，必须补合同号"
+    },
+    {
+      "phase": "F 补号-新主合同",
+      "state": "license-cited",
+      "verdict": "direct-answer",
+      "conclusion": "按 CT-NEW-MASTER 署名（林岚）作答并提示冲突"
+    },
+    {
+      "phase": "F 补号-旧附约",
+      "state": "license-cited",
+      "verdict": "direct-answer",
+      "conclusion": "按 CT-ANNEX-OLD 署名（周启明）作答"
+    }
+  ],
+  "phases": [
+    {
+      "title": "A 单一证据齐全合同 → 直接答",
+      "result": {
+        "state": "license-cited",
+        "release": 1,
+        "at": 1796100000,
+        "notes": [
+          "single-licence-scope"
+        ],
+        "reasons": {
+          "territory-excluded": 1
+        },
+        "contract_resolution": {
+          "status": "direct-answer",
+          "required_families": [
+            "duration",
+            "credit"
+          ],
+          "resolved": [
+            {
+              "asset": "asset-wp-007",
+              "agreement": "CT-NEW-MASTER",
+              "complete": true,
+              "missing_families": [],
+              "families": {
+                "duration": {
+                  "key": "wn-new-duration",
+                  "row_version": 1,
+                  "edition": 3,
+                  "quote": "作品编号 WP-2026-007（asset-wp-007）续期期限：自书面批准之日起十二个月。",
+                  "span": [
+                    2,
+                    50
+                  ]
+                },
+                "credit": {
+                  "key": "wn-new-credit",
+                  "row_version": 1,
+                  "edition": 3,
+                  "quote": "作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。",
+                  "span": [
+                    2,
+                    67
+                  ]
+                },
+                "territory": {
+                  "key": "wn-new-territory",
+                  "row_version": 1,
+                  "edition": 3,
+                  "quote": "作品编号 WP-2026-007（asset-wp-007）续期地区：仅限中国境内纸质复制发行。",
+                  "span": [
+                    2,
+                    50
+                  ]
+                }
+              },
+              "attribution_quote": "作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。",
+              "attribution_row_version": 1
+            }
+          ],
+          "assets": [
+            {
+              "asset": "asset-wp-007",
+              "packages": [
+                {
+                  "agreement": "CT-NEW-MASTER",
+                  "complete": true,
+                  "missing_families": [],
+                  "families": {
+                    "duration": {
+                      "key": "wn-new-duration",
+                      "row_version": 1,
+                      "edition": 3,
+                      "quote": "作品编号 WP-2026-007（asset-wp-007）续期期限：自书面批准之日起十二个月。",
+                      "span": [
+                        2,
+                        50
+                      ]
+                    },
+                    "credit": {
+                      "key": "wn-new-credit",
+                      "row_version": 1,
+                      "edition": 3,
+                      "quote": "作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。",
+                      "span": [
+                        2,
+                        67
+                      ]
+                    },
+                    "territory": {
+                      "key": "wn-new-territory",
+                      "row_version": 1,
+                      "edition": 3,
+                      "quote": "作品编号 WP-2026-007（asset-wp-007）续期地区：仅限中国境内纸质复制发行。",
+                      "span": [
+                        2,
+                        50
+                      ]
+                    }
+                  },
+                  "attribution_quote": "作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。",
+                  "attribution_row_version": 1
+                }
+              ]
+            }
+          ],
+          "attribution_conflict": false,
+          "conflicting_families": [],
+          "conflict_quotes": {},
+          "contract_number_required": false
+        },
+        "answer": "作品编号 WP-2026-007（asset-wp-007）续期期限：自书面批准之日起十二个月。\n作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。\n作品编号 WP-2026-007（asset-wp-007）续期地区：仅限中国境内纸质复制发行。",
+        "agreement": "CT-NEW-MASTER",
+        "citations": [
+          {
+            "id": "wn-new-duration",
+            "agreement": "CT-NEW-MASTER",
+            "usage": "duration",
+            "row_version": 1,
+            "quote": "作品编号 WP-2026-007（asset-wp-007）续期期限：自书面批准之日起十二个月。"
+          },
+          {
+            "id": "wn-new-credit",
+            "agreement": "CT-NEW-MASTER",
+            "usage": "credit",
+            "row_version": 1,
+            "quote": "作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。"
+          },
+          {
+            "id": "wn-new-territory",
+            "agreement": "CT-NEW-MASTER",
+            "usage": "territory",
+            "row_version": 1,
+            "quote": "作品编号 WP-2026-007（asset-wp-007）续期地区：仅限中国境内纸质复制发行。"
+          }
+        ],
+        "items": [
+          {
+            "license_section": "wn-new-duration",
+            "agreement": "CT-NEW-MASTER",
+            "permitted_use": "duration",
+            "row_version": 1,
+            "quote": "作品编号 WP-2026-007（asset-wp-007）续期期限：自书面批准之日起十二个月。"
+          },
+          {
+            "license_section": "wn-new-credit",
+            "agreement": "CT-NEW-MASTER",
+            "permitted_use": "credit",
+            "row_version": 1,
+            "quote": "作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。"
+          },
+          {
+            "license_section": "wn-new-territory",
+            "agreement": "CT-NEW-MASTER",
+            "permitted_use": "territory",
+            "row_version": 1,
+            "quote": "作品编号 WP-2026-007（asset-wp-007）续期地区：仅限中国境内纸质复制发行。"
+          }
+        ],
+        "handoff": null,
+        "counts": {
+          "indexed": 4,
+          "recalled": 4,
+          "eligible": 4,
+          "contextualized": 3,
+          "selected": 3
+        }
+      }
+    },
+    {
+      "title": "B 时限内追问且引文有效 → 沿用原合同",
+      "first_agreement": "CT-NEW-MASTER",
+      "citations_reused_verbatim": true,
+      "result": {
+        "state": "license-cited",
+        "release": 1,
+        "at": 1796100600,
+        "notes": [
+          "single-licence-scope"
+        ],
+        "reasons": {
+          "territory-excluded": 1
+        },
+        "contract_resolution": {
+          "status": "direct-answer",
+          "requested_agreement": "CT-NEW-MASTER",
+          "resolved_agreement": "CT-NEW-MASTER",
+          "required_families": [
+            "duration",
+            "credit"
+          ],
+          "resolved": [
+            {
+              "asset": "asset-wp-007",
+              "agreement": "CT-NEW-MASTER",
+              "complete": true,
+              "missing_families": [],
+              "families": {
+                "duration": {
+                  "key": "wn-new-duration",
+                  "row_version": 1,
+                  "edition": 3,
+                  "quote": "作品编号 WP-2026-007（asset-wp-007）续期期限：自书面批准之日起十二个月。",
+                  "span": [
+                    2,
+                    50
+                  ]
+                },
+                "credit": {
+                  "key": "wn-new-credit",
+                  "row_version": 1,
+                  "edition": 3,
+                  "quote": "作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。",
+                  "span": [
+                    2,
+                    67
+                  ]
+                },
+                "territory": {
+                  "key": "wn-new-territory",
+                  "row_version": 1,
+                  "edition": 3,
+                  "quote": "作品编号 WP-2026-007（asset-wp-007）续期地区：仅限中国境内纸质复制发行。",
+                  "span": [
+                    2,
+                    50
+                  ]
+                }
+              },
+              "attribution_quote": "作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。",
+              "attribution_row_version": 1
+            }
+          ],
+          "assets": [
+            {
+              "asset": "asset-wp-007",
+              "packages": [
+                {
+                  "agreement": "CT-NEW-MASTER",
+                  "complete": true,
+                  "missing_families": [],
+                  "families": {
+                    "duration": {
+                      "key": "wn-new-duration",
+                      "row_version": 1,
+                      "edition": 3,
+                      "quote": "作品编号 WP-2026-007（asset-wp-007）续期期限：自书面批准之日起十二个月。",
+                      "span": [
+                        2,
+                        50
+                      ]
+                    },
+                    "credit": {
+                      "key": "wn-new-credit",
+                      "row_version": 1,
+                      "edition": 3,
+                      "quote": "作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。",
+                      "span": [
+                        2,
+                        67
+                      ]
+                    },
+                    "territory": {
+                      "key": "wn-new-territory",
+                      "row_version": 1,
+                      "edition": 3,
+                      "quote": "作品编号 WP-2026-007（asset-wp-007）续期地区：仅限中国境内纸质复制发行。",
+                      "span": [
+                        2,
+                        50
+                      ]
+                    }
+                  },
+                  "attribution_quote": "作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。",
+                  "attribution_row_version": 1
+                }
+              ]
+            }
+          ],
+          "conflicting_families": [],
+          "conflict_quotes": {},
+          "attribution_conflict": false,
+          "contract_number_required": false
+        },
+        "answer": "作品编号 WP-2026-007（asset-wp-007）续期期限：自书面批准之日起十二个月。\n作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。\n作品编号 WP-2026-007（asset-wp-007）续期地区：仅限中国境内纸质复制发行。",
+        "agreement": "CT-NEW-MASTER",
+        "citations": [
+          {
+            "id": "wn-new-duration",
+            "agreement": "CT-NEW-MASTER",
+            "usage": "duration",
+            "row_version": 1,
+            "quote": "作品编号 WP-2026-007（asset-wp-007）续期期限：自书面批准之日起十二个月。"
+          },
+          {
+            "id": "wn-new-credit",
+            "agreement": "CT-NEW-MASTER",
+            "usage": "credit",
+            "row_version": 1,
+            "quote": "作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。"
+          },
+          {
+            "id": "wn-new-territory",
+            "agreement": "CT-NEW-MASTER",
+            "usage": "territory",
+            "row_version": 1,
+            "quote": "作品编号 WP-2026-007（asset-wp-007）续期地区：仅限中国境内纸质复制发行。"
+          }
+        ],
+        "items": [
+          {
+            "license_section": "wn-new-duration",
+            "agreement": "CT-NEW-MASTER",
+            "permitted_use": "duration",
+            "row_version": 1,
+            "quote": "作品编号 WP-2026-007（asset-wp-007）续期期限：自书面批准之日起十二个月。"
+          },
+          {
+            "license_section": "wn-new-credit",
+            "agreement": "CT-NEW-MASTER",
+            "permitted_use": "credit",
+            "row_version": 1,
+            "quote": "作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。"
+          },
+          {
+            "license_section": "wn-new-territory",
+            "agreement": "CT-NEW-MASTER",
+            "permitted_use": "territory",
+            "row_version": 1,
+            "quote": "作品编号 WP-2026-007（asset-wp-007）续期地区：仅限中国境内纸质复制发行。"
+          }
+        ],
+        "handoff": null,
+        "counts": {
+          "indexed": 4,
+          "recalled": 4,
+          "eligible": 4,
+          "contextualized": 3,
+          "selected": 3
+        }
+      }
+    },
+    {
+      "title": "C 超过 followup_ttl(900s) → 拒绝承接",
+      "result": {
+        "state": "ask-rights-team",
+        "release": 1,
+        "at": 1796101200,
+        "notes": [
+          "no-eligible-candidates",
+          "expired-or-missing-context"
+        ],
+        "reasons": {},
+        "contract_resolution": {
+          "status": "conversation-not-continued",
+          "code": "expired-or-missing-context",
+          "contract_number_required": false
+        },
+        "answer": null,
+        "agreement": null,
+        "citations": [],
+        "items": [],
+        "handoff": {
+          "action": "追问已超出时限或原引文失效，请按作品编号重新发起查询。",
+          "team": "授权组会话岗"
+        },
+        "counts": {
+          "indexed": 4,
+          "recalled": 0,
+          "eligible": 0,
+          "contextualized": 0,
+          "selected": 0
+        }
+      }
+    },
+    {
+      "title": "D 原引文换版失效 → 拒绝承接",
+      "published_revision": 2,
+      "result": {
+        "state": "ask-rights-team",
+        "release": 2,
+        "at": 1796100300,
+        "notes": [
+          "no-eligible-candidates",
+          "expired-or-missing-context"
+        ],
+        "reasons": {},
+        "contract_resolution": {
+          "status": "conversation-not-continued",
+          "code": "expired-or-missing-context",
+          "contract_number_required": false
+        },
+        "answer": null,
+        "agreement": null,
+        "citations": [],
+        "items": [],
+        "handoff": {
+          "action": "追问已超出时限或原引文失效，请按作品编号重新发起查询。",
+          "team": "授权组会话岗"
+        },
+        "counts": {
+          "indexed": 4,
+          "recalled": 0,
+          "eligible": 0,
+          "contextualized": 0,
+          "selected": 0
+        }
+      }
+    },
+    {
+      "title": "E 两份完整合同署名冲突 → 要求补合同号",
+      "release": 2,
+      "result": {
+        "state": "ask-rights-team",
+        "release": 2,
+        "at": 1796100000,
+        "notes": [
+          "ask-for-agreement-reference"
+        ],
+        "reasons": {
+          "ambiguous-agreement": 2,
+          "territory-excluded": 1
+        },
+        "contract_resolution": {
+          "status": "contract-number-required",
+          "reason": "multiple-complete-contracts",
+          "required_families": [
+            "duration",
+            "credit"
+          ],
+          "blocked_assets": [
+            "asset-wp-007"
+          ],
+          "conflicts": [
+            {
+              "asset": "asset-wp-007",
+              "candidates": [
+                {
+                  "agreement": "CT-ANNEX-OLD",
+                  "complete": true,
+                  "missing_families": [],
+                  "families": {
+                    "duration": {
+                      "key": "wn-old-duration",
+                      "row_version": 2,
+                      "edition": 1,
+                      "quote": "作品编号 WP-2026-007（asset-wp-007）旧附约期限：续期六个月，自书面批准之日起算。",
+                      "span": [
+                        2,
+                        54
+                      ]
+                    },
+                    "credit": {
+                      "key": "wn-old-credit",
+                      "row_version": 2,
+                      "edition": 1,
+                      "quote": "作品编号 WP-2026-007（asset-wp-007）旧附约署名：每版须标注「© 2018 市档案馆 · 摄影师 周启明」。",
+                      "span": [
+                        2,
+                        67
+                      ]
+                    }
+                  },
+                  "attribution_quote": "作品编号 WP-2026-007（asset-wp-007）旧附约署名：每版须标注「© 2018 市档案馆 · 摄影师 周启明」。",
+                  "attribution_row_version": 2
+                },
+                {
+                  "agreement": "CT-NEW-MASTER",
+                  "complete": true,
+                  "missing_families": [],
+                  "families": {
+                    "duration": {
+                      "key": "wn-new-duration",
+                      "row_version": 1,
+                      "edition": 3,
+                      "quote": "作品编号 WP-2026-007（asset-wp-007）续期期限：自书面批准之日起十二个月。",
+                      "span": [
+                        2,
+                        50
+                      ]
+                    },
+                    "credit": {
+                      "key": "wn-new-credit",
+                      "row_version": 1,
+                      "edition": 3,
+                      "quote": "作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。",
+                      "span": [
+                        2,
+                        67
+                      ]
+                    },
+                    "territory": {
+                      "key": "wn-new-territory",
+                      "row_version": 1,
+                      "edition": 3,
+                      "quote": "作品编号 WP-2026-007（asset-wp-007）续期地区：仅限中国境内纸质复制发行。",
+                      "span": [
+                        2,
+                        50
+                      ]
+                    }
+                  },
+                  "attribution_quote": "作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。",
+                  "attribution_row_version": 1
+                }
+              ],
+              "conflicting_families": [
+                "credit",
+                "duration"
+              ],
+              "conflict_quotes": {
+                "duration": {
+                  "CT-ANNEX-OLD": "作品编号 WP-2026-007（asset-wp-007）旧附约期限：续期六个月，自书面批准之日起算。",
+                  "CT-NEW-MASTER": "作品编号 WP-2026-007（asset-wp-007）续期期限：自书面批准之日起十二个月。"
+                },
+                "credit": {
+                  "CT-ANNEX-OLD": "作品编号 WP-2026-007（asset-wp-007）旧附约署名：每版须标注「© 2018 市档案馆 · 摄影师 周启明」。",
+                  "CT-NEW-MASTER": "作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。"
+                }
+              },
+              "attribution_conflict": true
+            }
+          ],
+          "attribution_conflict": true,
+          "assets": [
+            {
+              "asset": "asset-wp-007",
+              "packages": [
+                {
+                  "agreement": "CT-ANNEX-OLD",
+                  "complete": true,
+                  "missing_families": [],
+                  "families": {
+                    "duration": {
+                      "key": "wn-old-duration",
+                      "row_version": 2,
+                      "edition": 1,
+                      "quote": "作品编号 WP-2026-007（asset-wp-007）旧附约期限：续期六个月，自书面批准之日起算。",
+                      "span": [
+                        2,
+                        54
+                      ]
+                    },
+                    "credit": {
+                      "key": "wn-old-credit",
+                      "row_version": 2,
+                      "edition": 1,
+                      "quote": "作品编号 WP-2026-007（asset-wp-007）旧附约署名：每版须标注「© 2018 市档案馆 · 摄影师 周启明」。",
+                      "span": [
+                        2,
+                        67
+                      ]
+                    }
+                  },
+                  "attribution_quote": "作品编号 WP-2026-007（asset-wp-007）旧附约署名：每版须标注「© 2018 市档案馆 · 摄影师 周启明」。",
+                  "attribution_row_version": 2
+                },
+                {
+                  "agreement": "CT-NEW-MASTER",
+                  "complete": true,
+                  "missing_families": [],
+                  "families": {
+                    "duration": {
+                      "key": "wn-new-duration",
+                      "row_version": 1,
+                      "edition": 3,
+                      "quote": "作品编号 WP-2026-007（asset-wp-007）续期期限：自书面批准之日起十二个月。",
+                      "span": [
+                        2,
+                        50
+                      ]
+                    },
+                    "credit": {
+                      "key": "wn-new-credit",
+                      "row_version": 1,
+                      "edition": 3,
+                      "quote": "作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。",
+                      "span": [
+                        2,
+                        67
+                      ]
+                    },
+                    "territory": {
+                      "key": "wn-new-territory",
+                      "row_version": 1,
+                      "edition": 3,
+                      "quote": "作品编号 WP-2026-007（asset-wp-007）续期地区：仅限中国境内纸质复制发行。",
+                      "span": [
+                        2,
+                        50
+                      ]
+                    }
+                  },
+                  "attribution_quote": "作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。",
+                  "attribution_row_version": 1
+                }
+              ]
+            }
+          ],
+          "contract_number_required": true
+        },
+        "answer": null,
+        "agreement": null,
+        "citations": [],
+        "items": [],
+        "handoff": {
+          "action": "同一作品存在两份证据齐全但署名不一致的合同，请补填合同编号后再答复，系统不自行择新。",
+          "team": "授权组合同管理岗"
+        },
+        "counts": {
+          "indexed": 6,
+          "recalled": 6,
+          "eligible": 6,
+          "contextualized": 5,
+          "selected": 0
+        }
+      }
+    },
+    {
+      "title": "F 补填合同号后按指定合同作答（并保留署名冲突提示）",
+      "new_master": {
+        "state": "license-cited",
+        "release": 2,
+        "at": 1796100000,
+        "notes": [
+          "single-licence-scope"
+        ],
+        "reasons": {
+          "territory-excluded": 1
+        },
+        "contract_resolution": {
+          "status": "direct-answer",
+          "requested_agreement": "CT-NEW-MASTER",
+          "resolved_agreement": "CT-NEW-MASTER",
+          "required_families": [
+            "duration",
+            "credit"
+          ],
+          "resolved": [
+            {
+              "asset": "asset-wp-007",
+              "agreement": "CT-NEW-MASTER",
+              "complete": true,
+              "missing_families": [],
+              "families": {
+                "duration": {
+                  "key": "wn-new-duration",
+                  "row_version": 1,
+                  "edition": 3,
+                  "quote": "作品编号 WP-2026-007（asset-wp-007）续期期限：自书面批准之日起十二个月。",
+                  "span": [
+                    2,
+                    50
+                  ]
+                },
+                "credit": {
+                  "key": "wn-new-credit",
+                  "row_version": 1,
+                  "edition": 3,
+                  "quote": "作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。",
+                  "span": [
+                    2,
+                    67
+                  ]
+                },
+                "territory": {
+                  "key": "wn-new-territory",
+                  "row_version": 1,
+                  "edition": 3,
+                  "quote": "作品编号 WP-2026-007（asset-wp-007）续期地区：仅限中国境内纸质复制发行。",
+                  "span": [
+                    2,
+                    50
+                  ]
+                }
+              },
+              "attribution_quote": "作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。",
+              "attribution_row_version": 1
+            }
+          ],
+          "assets": [
+            {
+              "asset": "asset-wp-007",
+              "packages": [
+                {
+                  "agreement": "CT-ANNEX-OLD",
+                  "complete": true,
+                  "missing_families": [],
+                  "families": {
+                    "duration": {
+                      "key": "wn-old-duration",
+                      "row_version": 2,
+                      "edition": 1,
+                      "quote": "作品编号 WP-2026-007（asset-wp-007）旧附约期限：续期六个月，自书面批准之日起算。",
+                      "span": [
+                        2,
+                        54
+                      ]
+                    },
+                    "credit": {
+                      "key": "wn-old-credit",
+                      "row_version": 2,
+                      "edition": 1,
+                      "quote": "作品编号 WP-2026-007（asset-wp-007）旧附约署名：每版须标注「© 2018 市档案馆 · 摄影师 周启明」。",
+                      "span": [
+                        2,
+                        67
+                      ]
+                    }
+                  },
+                  "attribution_quote": "作品编号 WP-2026-007（asset-wp-007）旧附约署名：每版须标注「© 2018 市档案馆 · 摄影师 周启明」。",
+                  "attribution_row_version": 2
+                },
+                {
+                  "agreement": "CT-NEW-MASTER",
+                  "complete": true,
+                  "missing_families": [],
+                  "families": {
+                    "duration": {
+                      "key": "wn-new-duration",
+                      "row_version": 1,
+                      "edition": 3,
+                      "quote": "作品编号 WP-2026-007（asset-wp-007）续期期限：自书面批准之日起十二个月。",
+                      "span": [
+                        2,
+                        50
+                      ]
+                    },
+                    "credit": {
+                      "key": "wn-new-credit",
+                      "row_version": 1,
+                      "edition": 3,
+                      "quote": "作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。",
+                      "span": [
+                        2,
+                        67
+                      ]
+                    },
+                    "territory": {
+                      "key": "wn-new-territory",
+                      "row_version": 1,
+                      "edition": 3,
+                      "quote": "作品编号 WP-2026-007（asset-wp-007）续期地区：仅限中国境内纸质复制发行。",
+                      "span": [
+                        2,
+                        50
+                      ]
+                    }
+                  },
+                  "attribution_quote": "作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。",
+                  "attribution_row_version": 1
+                }
+              ]
+            }
+          ],
+          "conflicting_families": [
+            "credit",
+            "duration"
+          ],
+          "conflict_quotes": {
+            "duration": {
+              "CT-ANNEX-OLD": "作品编号 WP-2026-007（asset-wp-007）旧附约期限：续期六个月，自书面批准之日起算。",
+              "CT-NEW-MASTER": "作品编号 WP-2026-007（asset-wp-007）续期期限：自书面批准之日起十二个月。"
+            },
+            "credit": {
+              "CT-ANNEX-OLD": "作品编号 WP-2026-007（asset-wp-007）旧附约署名：每版须标注「© 2018 市档案馆 · 摄影师 周启明」。",
+              "CT-NEW-MASTER": "作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。"
+            }
+          },
+          "attribution_conflict": true,
+          "contract_number_required": false
+        },
+        "answer": "作品编号 WP-2026-007（asset-wp-007）续期期限：自书面批准之日起十二个月。\n作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。\n作品编号 WP-2026-007（asset-wp-007）续期地区：仅限中国境内纸质复制发行。",
+        "agreement": "CT-NEW-MASTER",
+        "citations": [
+          {
+            "id": "wn-new-duration",
+            "agreement": "CT-NEW-MASTER",
+            "usage": "duration",
+            "row_version": 1,
+            "quote": "作品编号 WP-2026-007（asset-wp-007）续期期限：自书面批准之日起十二个月。"
+          },
+          {
+            "id": "wn-new-credit",
+            "agreement": "CT-NEW-MASTER",
+            "usage": "credit",
+            "row_version": 1,
+            "quote": "作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。"
+          },
+          {
+            "id": "wn-new-territory",
+            "agreement": "CT-NEW-MASTER",
+            "usage": "territory",
+            "row_version": 1,
+            "quote": "作品编号 WP-2026-007（asset-wp-007）续期地区：仅限中国境内纸质复制发行。"
+          }
+        ],
+        "items": [
+          {
+            "license_section": "wn-new-duration",
+            "agreement": "CT-NEW-MASTER",
+            "permitted_use": "duration",
+            "row_version": 1,
+            "quote": "作品编号 WP-2026-007（asset-wp-007）续期期限：自书面批准之日起十二个月。"
+          },
+          {
+            "license_section": "wn-new-credit",
+            "agreement": "CT-NEW-MASTER",
+            "permitted_use": "credit",
+            "row_version": 1,
+            "quote": "作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。"
+          },
+          {
+            "license_section": "wn-new-territory",
+            "agreement": "CT-NEW-MASTER",
+            "permitted_use": "territory",
+            "row_version": 1,
+            "quote": "作品编号 WP-2026-007（asset-wp-007）续期地区：仅限中国境内纸质复制发行。"
+          }
+        ],
+        "handoff": null,
+        "counts": {
+          "indexed": 6,
+          "recalled": 6,
+          "eligible": 6,
+          "contextualized": 5,
+          "selected": 3
+        }
+      },
+      "old_annex": {
+        "state": "license-cited",
+        "release": 2,
+        "at": 1796100000,
+        "notes": [
+          "single-licence-scope"
+        ],
+        "reasons": {
+          "territory-excluded": 1
+        },
+        "contract_resolution": {
+          "status": "direct-answer",
+          "requested_agreement": "CT-ANNEX-OLD",
+          "resolved_agreement": "CT-ANNEX-OLD",
+          "required_families": [
+            "duration",
+            "credit"
+          ],
+          "resolved": [
+            {
+              "asset": "asset-wp-007",
+              "agreement": "CT-ANNEX-OLD",
+              "complete": true,
+              "missing_families": [],
+              "families": {
+                "duration": {
+                  "key": "wn-old-duration",
+                  "row_version": 2,
+                  "edition": 1,
+                  "quote": "作品编号 WP-2026-007（asset-wp-007）旧附约期限：续期六个月，自书面批准之日起算。",
+                  "span": [
+                    2,
+                    54
+                  ]
+                },
+                "credit": {
+                  "key": "wn-old-credit",
+                  "row_version": 2,
+                  "edition": 1,
+                  "quote": "作品编号 WP-2026-007（asset-wp-007）旧附约署名：每版须标注「© 2018 市档案馆 · 摄影师 周启明」。",
+                  "span": [
+                    2,
+                    67
+                  ]
+                }
+              },
+              "attribution_quote": "作品编号 WP-2026-007（asset-wp-007）旧附约署名：每版须标注「© 2018 市档案馆 · 摄影师 周启明」。",
+              "attribution_row_version": 2
+            }
+          ],
+          "assets": [
+            {
+              "asset": "asset-wp-007",
+              "packages": [
+                {
+                  "agreement": "CT-ANNEX-OLD",
+                  "complete": true,
+                  "missing_families": [],
+                  "families": {
+                    "duration": {
+                      "key": "wn-old-duration",
+                      "row_version": 2,
+                      "edition": 1,
+                      "quote": "作品编号 WP-2026-007（asset-wp-007）旧附约期限：续期六个月，自书面批准之日起算。",
+                      "span": [
+                        2,
+                        54
+                      ]
+                    },
+                    "credit": {
+                      "key": "wn-old-credit",
+                      "row_version": 2,
+                      "edition": 1,
+                      "quote": "作品编号 WP-2026-007（asset-wp-007）旧附约署名：每版须标注「© 2018 市档案馆 · 摄影师 周启明」。",
+                      "span": [
+                        2,
+                        67
+                      ]
+                    }
+                  },
+                  "attribution_quote": "作品编号 WP-2026-007（asset-wp-007）旧附约署名：每版须标注「© 2018 市档案馆 · 摄影师 周启明」。",
+                  "attribution_row_version": 2
+                },
+                {
+                  "agreement": "CT-NEW-MASTER",
+                  "complete": true,
+                  "missing_families": [],
+                  "families": {
+                    "duration": {
+                      "key": "wn-new-duration",
+                      "row_version": 1,
+                      "edition": 3,
+                      "quote": "作品编号 WP-2026-007（asset-wp-007）续期期限：自书面批准之日起十二个月。",
+                      "span": [
+                        2,
+                        50
+                      ]
+                    },
+                    "credit": {
+                      "key": "wn-new-credit",
+                      "row_version": 1,
+                      "edition": 3,
+                      "quote": "作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。",
+                      "span": [
+                        2,
+                        67
+                      ]
+                    },
+                    "territory": {
+                      "key": "wn-new-territory",
+                      "row_version": 1,
+                      "edition": 3,
+                      "quote": "作品编号 WP-2026-007（asset-wp-007）续期地区：仅限中国境内纸质复制发行。",
+                      "span": [
+                        2,
+                        50
+                      ]
+                    }
+                  },
+                  "attribution_quote": "作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。",
+                  "attribution_row_version": 1
+                }
+              ]
+            }
+          ],
+          "conflicting_families": [
+            "credit",
+            "duration"
+          ],
+          "conflict_quotes": {
+            "duration": {
+              "CT-ANNEX-OLD": "作品编号 WP-2026-007（asset-wp-007）旧附约期限：续期六个月，自书面批准之日起算。",
+              "CT-NEW-MASTER": "作品编号 WP-2026-007（asset-wp-007）续期期限：自书面批准之日起十二个月。"
+            },
+            "credit": {
+              "CT-ANNEX-OLD": "作品编号 WP-2026-007（asset-wp-007）旧附约署名：每版须标注「© 2018 市档案馆 · 摄影师 周启明」。",
+              "CT-NEW-MASTER": "作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。"
+            }
+          },
+          "attribution_conflict": true,
+          "contract_number_required": false
+        },
+        "answer": "作品编号 WP-2026-007（asset-wp-007）旧附约期限：续期六个月，自书面批准之日起算。\n作品编号 WP-2026-007（asset-wp-007）旧附约署名：每版须标注「© 2018 市档案馆 · 摄影师 周启明」。",
+        "agreement": "CT-ANNEX-OLD",
+        "citations": [
+          {
+            "id": "wn-old-duration",
+            "agreement": "CT-ANNEX-OLD",
+            "usage": "duration",
+            "row_version": 2,
+            "quote": "作品编号 WP-2026-007（asset-wp-007）旧附约期限：续期六个月，自书面批准之日起算。"
+          },
+          {
+            "id": "wn-old-credit",
+            "agreement": "CT-ANNEX-OLD",
+            "usage": "credit",
+            "row_version": 2,
+            "quote": "作品编号 WP-2026-007（asset-wp-007）旧附约署名：每版须标注「© 2018 市档案馆 · 摄影师 周启明」。"
+          }
+        ],
+        "items": [
+          {
+            "license_section": "wn-old-duration",
+            "agreement": "CT-ANNEX-OLD",
+            "permitted_use": "duration",
+            "row_version": 2,
+            "quote": "作品编号 WP-2026-007（asset-wp-007）旧附约期限：续期六个月，自书面批准之日起算。"
+          },
+          {
+            "license_section": "wn-old-credit",
+            "agreement": "CT-ANNEX-OLD",
+            "permitted_use": "credit",
+            "row_version": 2,
+            "quote": "作品编号 WP-2026-007（asset-wp-007）旧附约署名：每版须标注「© 2018 市档案馆 · 摄影师 周启明」。"
+          }
+        ],
+        "handoff": null,
+        "counts": {
+          "indexed": 6,
+          "recalled": 6,
+          "eligible": 6,
+          "contextualized": 5,
+          "selected": 2
+        }
+      }
+    }
+  ]
+}

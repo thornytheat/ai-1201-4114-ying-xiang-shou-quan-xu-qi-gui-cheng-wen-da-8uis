@@ -1,0 +1,462 @@
+{
+  "initial": {
+    "base": 0,
+    "operation_id": "wn-initial-state-a",
+    "settings": {
+      "collection_coverage": [
+        "photographs",
+        "negatives"
+      ],
+      "collection_default": "photographs",
+      "explain_handoff_directory": {
+        "default": {
+          "team": "Rights Desk 授权组",
+          "action": "请核对作品编号与已签合同后再办理续期答复。"
+        },
+        "ambiguous-agreement": {
+          "team": "授权组合同管理岗",
+          "action": "同一作品存在两份证据齐全但署名不一致的合同，请补填合同编号后再答复，系统不自行择新。"
+        },
+        "contract-evidence-incomplete": {
+          "team": "授权组证据岗",
+          "action": "期限与署名未能在同一份已签合同内集齐引文，请补全合同证据或合同编号。"
+        },
+        "expired-or-missing-context": {
+          "team": "授权组会话岗",
+          "action": "追问已超出时限或原引文失效，请按作品编号重新发起查询。"
+        }
+      },
+      "followup_ttl": 900,
+      "license_renewal_need_aliases": {
+        "image renewal": "archive reproduction",
+        "picture reuse": "archive reproduction",
+        "print licence": "archive reproduction"
+      },
+      "minimum_coverage": 0.5,
+      "plan_renewal_sources": [
+        "field-log",
+        "publisher-register"
+      ],
+      "plan_renewal_stations": [
+        "image_licensing-office",
+        "image_licensing-satellite"
+      ],
+      "recall_limit": 100,
+      "renewal_references": [
+        "that license",
+        "the same asset",
+        "同一件影像"
+      ]
+    },
+    "upsert": [
+      {
+        "affiliated_archive": "image_licensing-office",
+        "agreement": "CT-NEW-MASTER",
+        "allowed_copies": 5000.0,
+        "answer_key": "十二个月",
+        "approved": true,
+        "area": "photographs",
+        "asset_reference": "asset-wp-007",
+        "clause_family": "duration",
+        "contract_use_pct": 65.0,
+        "counterparties": [
+          "wn-registry"
+        ],
+        "default_walk_m": 145,
+        "deny_readers": [],
+        "duration_months": 12.0,
+        "edition": 3,
+        "grants": [
+          "public"
+        ],
+        "id": "wn-new-duration",
+        "image_license_term_facets": [
+          "work-number-renewal",
+          "asset-wp-007",
+          "duration"
+        ],
+        "image_license_term_group": "wn-new-master",
+        "image_license_term_live_from": 1796013600,
+        "image_license_term_live_until": 1796121600,
+        "image_license_term_publisher": "operations",
+        "image_license_term_terms": [
+          "WP-2026-007",
+          "work number renewal",
+          "duration"
+        ],
+        "licence_state": "open",
+        "license_heading": "WP-2026-007 · CT-NEW-MASTER · duration",
+        "location": [
+          125,
+          35
+        ],
+        "permitted_use": "duration",
+        "plan_renewal_batch": "readings-1",
+        "plan_renewal_updated_at": 1796099930,
+        "public_excerpt": true,
+        "publication": "signed-handbook",
+        "purposes": [
+          "print"
+        ],
+        "readers": [],
+        "recorded_at": 1796099400,
+        "renewal_from": 1796096400,
+        "renewal_review_days": 10.0,
+        "renewal_until": 1796110800,
+        "scope_proof": "signed-handbook",
+        "sections": [
+          {
+            "heading": "WP-2026-007 续期 期限",
+            "start": 2,
+            "end": 50
+          }
+        ],
+        "signed": true,
+        "supersedes": [],
+        "territory": "domestic",
+        "territory_group": "field-log",
+        "text": "  作品编号 WP-2026-007（asset-wp-007）续期期限：自书面批准之日起十二个月。\n  CT-NEW-MASTER 期限条款（已签署新主合同）。"
+      },
+      {
+        "affiliated_archive": "image_licensing-satellite",
+        "agreement": "CT-NEW-MASTER",
+        "allowed_copies": 5000.0,
+        "answer_key": "林岚",
+        "approved": true,
+        "area": "photographs",
+        "asset_reference": "asset-wp-007",
+        "clause_family": "credit",
+        "contract_use_pct": 65.0,
+        "counterparties": [
+          "wn-registry"
+        ],
+        "default_walk_m": 145,
+        "deny_readers": [],
+        "duration_months": 12.0,
+        "edition": 3,
+        "grants": [
+          "public"
+        ],
+        "id": "wn-new-credit",
+        "image_license_term_facets": [
+          "work-number-renewal",
+          "asset-wp-007",
+          "credit"
+        ],
+        "image_license_term_group": "wn-new-master",
+        "image_license_term_live_from": 1796013600,
+        "image_license_term_live_until": 1796121600,
+        "image_license_term_publisher": "operations",
+        "image_license_term_terms": [
+          "WP-2026-007",
+          "work number renewal",
+          "credit"
+        ],
+        "licence_state": "open",
+        "license_heading": "WP-2026-007 · CT-NEW-MASTER · credit",
+        "location": [
+          125,
+          35
+        ],
+        "permitted_use": "credit",
+        "plan_renewal_batch": "readings-1",
+        "plan_renewal_updated_at": 1796099930,
+        "public_excerpt": true,
+        "publication": "signed-handbook",
+        "purposes": [
+          "print"
+        ],
+        "readers": [],
+        "recorded_at": 1796099400,
+        "renewal_from": 1796096400,
+        "renewal_review_days": 10.0,
+        "renewal_until": 1796110800,
+        "scope_proof": "signed-handbook",
+        "sections": [
+          {
+            "heading": "WP-2026-007 署名",
+            "start": 2,
+            "end": 67
+          }
+        ],
+        "signed": true,
+        "supersedes": [],
+        "territory": "domestic",
+        "territory_group": "publisher-register",
+        "text": "  作品编号 WP-2026-007（asset-wp-007）署名要求：每版印件须标注「© 2024 市档案馆 · 摄影师 林岚」。\n  CT-NEW-MASTER 署名条款（已签署新主合同）。"
+      },
+      {
+        "affiliated_archive": "image_licensing-office",
+        "agreement": "CT-NEW-MASTER",
+        "allowed_copies": 5000.0,
+        "answer_key": "境内",
+        "approved": true,
+        "area": "photographs",
+        "asset_reference": "asset-wp-007",
+        "clause_family": "territory",
+        "contract_use_pct": 65.0,
+        "counterparties": [
+          "wn-registry"
+        ],
+        "default_walk_m": 145,
+        "deny_readers": [],
+        "duration_months": 12.0,
+        "edition": 3,
+        "grants": [
+          "public"
+        ],
+        "id": "wn-new-territory",
+        "image_license_term_facets": [
+          "work-number-renewal",
+          "asset-wp-007",
+          "territory"
+        ],
+        "image_license_term_group": "wn-new-master",
+        "image_license_term_live_from": 1796013600,
+        "image_license_term_live_until": 1796121600,
+        "image_license_term_publisher": "operations",
+        "image_license_term_terms": [
+          "WP-2026-007",
+          "work number renewal",
+          "territory"
+        ],
+        "licence_state": "open",
+        "license_heading": "WP-2026-007 · CT-NEW-MASTER · territory",
+        "location": [
+          125,
+          35
+        ],
+        "permitted_use": "territory",
+        "plan_renewal_batch": "readings-1",
+        "plan_renewal_updated_at": 1796099930,
+        "public_excerpt": true,
+        "publication": "signed-handbook",
+        "purposes": [
+          "print"
+        ],
+        "readers": [],
+        "recorded_at": 1796099400,
+        "renewal_from": 1796096400,
+        "renewal_review_days": 10.0,
+        "renewal_until": 1796110800,
+        "scope_proof": "signed-handbook",
+        "sections": [
+          {
+            "heading": "WP-2026-007 地区",
+            "start": 2,
+            "end": 50
+          }
+        ],
+        "signed": true,
+        "supersedes": [],
+        "territory": "domestic",
+        "territory_group": "field-log",
+        "text": "  作品编号 WP-2026-007（asset-wp-007）续期地区：仅限中国境内纸质复制发行。\n  CT-NEW-MASTER 地区条款（已签署新主合同）。"
+      },
+      {
+        "affiliated_archive": "image_licensing-office",
+        "agreement": "CT-ANNEX-OLD",
+        "allowed_copies": 5000.0,
+        "answer_key": "六个月",
+        "approved": true,
+        "area": "photographs",
+        "asset_reference": "asset-wp-007",
+        "clause_family": "duration",
+        "contract_use_pct": 65.0,
+        "counterparties": [
+          "wn-registry"
+        ],
+        "default_walk_m": 145,
+        "deny_readers": [],
+        "duration_months": 6.0,
+        "edition": 1,
+        "grants": [
+          "public"
+        ],
+        "id": "wn-old-duration-overseas",
+        "image_license_term_facets": [
+          "work-number-renewal",
+          "asset-wp-007",
+          "duration"
+        ],
+        "image_license_term_group": "wn-old-annex-decoy",
+        "image_license_term_live_from": 1796013600,
+        "image_license_term_live_until": 1796121600,
+        "image_license_term_publisher": "operations",
+        "image_license_term_terms": [
+          "WP-2026-007",
+          "work number renewal",
+          "duration"
+        ],
+        "licence_state": "open",
+        "license_heading": "WP-2026-007 · CT-ANNEX-OLD · duration",
+        "location": [
+          125,
+          35
+        ],
+        "permitted_use": "duration",
+        "plan_renewal_batch": "readings-1",
+        "plan_renewal_updated_at": 1796099930,
+        "public_excerpt": true,
+        "publication": "signed-handbook",
+        "purposes": [
+          "print"
+        ],
+        "readers": [],
+        "recorded_at": 1796099400,
+        "renewal_from": 1796096400,
+        "renewal_review_days": 10.0,
+        "renewal_until": 1796110800,
+        "scope_proof": "signed-handbook",
+        "sections": [
+          {
+            "heading": "WP-2026-007 旧附约 期限",
+            "start": 2,
+            "end": 48
+          }
+        ],
+        "signed": true,
+        "supersedes": [],
+        "territory": "overseas",
+        "territory_group": "field-log",
+        "text": "  作品编号 WP-2026-007（asset-wp-007）旧附约期限：海外使用续期六个月。\n  CT-ANNEX-OLD 旧附约期限条款（地区越权样本）。"
+      },
+      {
+        "affiliated_archive": "image_licensing-office",
+        "agreement": "CT-ANNEX-OLD",
+        "allowed_copies": 5000.0,
+        "answer_key": "周启明",
+        "approved": false,
+        "area": "photographs",
+        "asset_reference": "asset-wp-007",
+        "clause_family": "credit",
+        "contract_use_pct": 65.0,
+        "counterparties": [
+          "wn-registry"
+        ],
+        "default_walk_m": 145,
+        "deny_readers": [],
+        "duration_months": 6.0,
+        "edition": 1,
+        "grants": [
+          "public"
+        ],
+        "id": "wn-old-credit-draft",
+        "image_license_term_facets": [
+          "work-number-renewal",
+          "asset-wp-007",
+          "credit"
+        ],
+        "image_license_term_group": "wn-old-annex-decoy",
+        "image_license_term_live_from": 1796013600,
+        "image_license_term_live_until": 1796121600,
+        "image_license_term_publisher": "operations",
+        "image_license_term_terms": [
+          "WP-2026-007",
+          "work number renewal",
+          "credit"
+        ],
+        "licence_state": "open",
+        "license_heading": "WP-2026-007 · CT-ANNEX-OLD · credit",
+        "location": [
+          125,
+          35
+        ],
+        "permitted_use": "credit",
+        "plan_renewal_batch": "readings-1",
+        "plan_renewal_updated_at": 1796099930,
+        "public_excerpt": false,
+        "publication": "signed-handbook",
+        "purposes": [
+          "print"
+        ],
+        "readers": [],
+        "recorded_at": 1796099400,
+        "renewal_from": 1796096400,
+        "renewal_review_days": 10.0,
+        "renewal_until": 1796110800,
+        "scope_proof": "signed-handbook",
+        "sections": [
+          {
+            "heading": "WP-2026-007 旧附约 署名",
+            "start": 2,
+            "end": 53
+          }
+        ],
+        "signed": false,
+        "supersedes": [],
+        "territory": "domestic",
+        "territory_group": "field-log",
+        "text": "  作品编号 WP-2026-007（asset-wp-007）旧附约署名（未签章草案）：摄影师 周启明。\n  CT-ANNEX-OLD 草案，尚未签署。"
+      },
+      {
+        "affiliated_archive": "image_licensing-office",
+        "agreement": "CT-ANNEX-OLD",
+        "allowed_copies": 5000.0,
+        "answer_key": "周启明",
+        "approved": true,
+        "area": "photographs",
+        "asset_reference": "asset-wp-007",
+        "clause_family": "credit",
+        "contract_use_pct": 65.0,
+        "counterparties": [
+          "wn-registry"
+        ],
+        "default_walk_m": 145,
+        "deny_readers": [],
+        "duration_months": 6.0,
+        "edition": 1,
+        "grants": [
+          "public"
+        ],
+        "id": "wn-old-credit-exhibition",
+        "image_license_term_facets": [
+          "work-number-renewal",
+          "asset-wp-007",
+          "credit"
+        ],
+        "image_license_term_group": "wn-old-annex-decoy",
+        "image_license_term_live_from": 1796013600,
+        "image_license_term_live_until": 1796121600,
+        "image_license_term_publisher": "operations",
+        "image_license_term_terms": [
+          "WP-2026-007",
+          "work number renewal",
+          "credit"
+        ],
+        "licence_state": "open",
+        "license_heading": "WP-2026-007 · CT-ANNEX-OLD · credit",
+        "location": [
+          125,
+          35
+        ],
+        "permitted_use": "credit",
+        "plan_renewal_batch": "readings-1",
+        "plan_renewal_updated_at": 1796099930,
+        "public_excerpt": true,
+        "publication": "signed-handbook",
+        "purposes": [
+          "exhibition"
+        ],
+        "readers": [],
+        "recorded_at": 1796099400,
+        "renewal_from": 1796096400,
+        "renewal_review_days": 10.0,
+        "renewal_until": 1796110800,
+        "scope_proof": "signed-handbook",
+        "sections": [
+          {
+            "heading": "WP-2026-007 旧附约 署名",
+            "start": 2,
+            "end": 53
+          }
+        ],
+        "signed": true,
+        "supersedes": [],
+        "territory": "domestic",
+        "territory_group": "field-log",
+        "text": "  作品编号 WP-2026-007（asset-wp-007）旧附约署名：展览用途须标注摄影师 周启明。\n  CT-ANNEX-OLD 署名条款（用途越权样本）。"
+      }
+    ]
+  }
+}

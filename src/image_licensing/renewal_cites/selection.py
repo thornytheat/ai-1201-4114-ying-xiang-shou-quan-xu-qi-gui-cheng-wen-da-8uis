@@ -3,6 +3,7 @@ import math
 
 from ..contracts import Rejected, finite, integer
 from .contracts import ImageLicenseTermSelection, ImageLicenseTermMerit
+from .package_resolution import resolve_contract_packages
 
 
 def top(license_scored):
@@ -56,36 +57,16 @@ def license_relevance_floor(license_query, license_rules):
 
 
 def select_license_matches(license_matches, license_query, license_rules, license_routing, limit):
-    agreements = {}
-    license_ignored = Counter()
-    for license_match in license_matches:
-        reference = license_match.license_signals['citation']
-        agreements.setdefault(reference['agreement'], []).append(license_match)
     selected = license_query.license_renewal_need.options.get('agreement')
     if selected is not None and not isinstance(selected, str):
         raise Rejected('invalid-agreement', 'agreement must be an identifier')
-    used = {key: group for key, group in agreements.items() if selected is None or key == selected}
-    if len(used) > 1:
-        return ImageLicenseTermSelection((), {'ambiguous-agreement': len(used)}, ('ask-for-agreement-reference',), license_routing)
-    license_eligible = []
-    topics = {}
-    for group in used.values():
-        covered = {key for license_match in group for key in license_match.image_license_term.get('supersedes', []) if isinstance(key, str)}
-        for license_match in group:
-            if license_match.key in covered:
-                license_ignored['superseded-license-clause'] += 1
-            else:
-                access = license_match.license_signals['citation']['usage']
-                topics.setdefault(access, []).append(license_match)
-    for provisions in topics.values():
-        latest_license_release = max(license_match.license_signals['citation']['edition'] for license_match in provisions)
-        current_license = [license_match for license_match in provisions if license_match.license_signals['citation']['edition'] == latest_license_release]
-        if len({license_match.license_signals['qualification'].casefold() for license_match in current_license}) > 1:
-            license_ignored['conflicting-renewal-terms'] += 1
-        else:
-            license_eligible.append(top((license_match.license_score, license_match) for license_match in current_license)[0])
-    ordered = top(license_eligible)[:limit]
-    return ImageLicenseTermSelection(tuple(scaled(value, license_match) for value, license_match in ordered), dict(license_ignored), ('single-licence-scope',), license_routing)
+    resolution = resolve_contract_packages(
+        license_matches, license_query, license_rules, selected, limit,
+    )
+    return ImageLicenseTermSelection(
+        resolution.found, dict(resolution.holds), resolution.notes,
+        license_routing, resolution.decision,
+    )
 
 
 def plan_renewal_priority(license_match, license_query, license_rules):

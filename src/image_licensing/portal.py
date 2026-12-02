@@ -36,7 +36,16 @@ class ImageLicenseTermDesk:
             if license_query.followup:
                 license_context = timely_focus(prior_license_receipt, license_edition, license_query)
                 if license_context:
-                    license_query = parse_license_query(replace(license_renewal_need, prior_focus=license_context), license_edition.license_rules)
+                    # A timely follow-up with verified citations continues under the
+                    # original contract even if the current catalog now lists more
+                    # candidate agreements; the prior answer's agreement is pinned.
+                    pinned_options = dict(license_renewal_need.options)
+                    if prior_license_receipt.get('agreement'):
+                        pinned_options['agreement'] = prior_license_receipt['agreement']
+                    license_query = parse_license_query(
+                        replace(license_renewal_need, prior_focus=license_context, options=pinned_options),
+                        license_edition.license_rules,
+                    )
             license_visible, license_exclusions = visible_image_license_terms(license_edition, license_query)
             pool = retrieve_image_license_terms(license_query, license_edition, license_visible)
             license_eligible_pool = screen_image_license_terms(pool.license_matches, license_query, license_edition.license_rules)

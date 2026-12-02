@@ -39,4 +39,5 @@ def order_license_matches(license_context, license_query, license_rules):
     if len(returned) != len(license_outcome.found) or len(returned) > limit or not returned <= license_eligible:
         raise Rejected('invalid-selection-set', 'selection violated uniqueness, capacity or eligibility', 500)
     license_omitted.update(license_outcome.holds)
-    return ImageLicenseTermSelection(found, dict(license_omitted), license_outcome.notes, license_outcome.route)
+    return ImageLicenseTermSelection(found, dict(license_omitted), license_outcome.notes, license_outcome.route,
+                                      license_outcome.contract_resolution)

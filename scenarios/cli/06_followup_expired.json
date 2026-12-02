@@ -1,0 +1,11 @@
+{
+  "query": "同一件影像 期限 署名",
+  "at": 1796101200,
+  "limit": 6,
+  "request_id": "cli-follow-expired",
+  "options": {
+    "collection": "photographs",
+    "territory": "domestic"
+  },
+  "previous": "cli-first"
+}

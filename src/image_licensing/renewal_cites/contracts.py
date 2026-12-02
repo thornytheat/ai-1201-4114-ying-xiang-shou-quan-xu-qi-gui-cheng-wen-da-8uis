@@ -9,6 +9,7 @@ class ImageLicenseTermSelection:
     holds: dict[str, int] = field(default_factory=dict)
     notes: tuple[str, ...] = ()
     route: dict = field(default_factory=dict)
+    contract_resolution: dict = field(default_factory=dict)
 
 
 @dataclass(frozen=True)

@@ -1,0 +1,142 @@
+{
+  "base": 1,
+  "operation_id": "wn-state-b-complete-old-annex",
+  "upsert": [
+    {
+      "affiliated_archive": "image_licensing-office",
+      "agreement": "CT-ANNEX-OLD",
+      "allowed_copies": 5000.0,
+      "answer_key": "六个月",
+      "approved": true,
+      "area": "photographs",
+      "asset_reference": "asset-wp-007",
+      "clause_family": "duration",
+      "contract_use_pct": 65.0,
+      "counterparties": [
+        "wn-registry"
+      ],
+      "default_walk_m": 145,
+      "deny_readers": [],
+      "duration_months": 6.0,
+      "edition": 1,
+      "grants": [
+        "public"
+      ],
+      "id": "wn-old-duration",
+      "image_license_term_facets": [
+        "work-number-renewal",
+        "asset-wp-007",
+        "duration"
+      ],
+      "image_license_term_group": "wn-old-annex",
+      "image_license_term_live_from": 1796013600,
+      "image_license_term_live_until": 1796121600,
+      "image_license_term_publisher": "operations",
+      "image_license_term_terms": [
+        "WP-2026-007",
+        "work number renewal",
+        "duration"
+      ],
+      "licence_state": "open",
+      "license_heading": "WP-2026-007 · CT-ANNEX-OLD · duration",
+      "location": [
+        125,
+        35
+      ],
+      "permitted_use": "duration",
+      "plan_renewal_batch": "readings-1",
+      "plan_renewal_updated_at": 1796099930,
+      "public_excerpt": true,
+      "publication": "signed-handbook",
+      "purposes": [
+        "print"
+      ],
+      "readers": [],
+      "recorded_at": 1796099400,
+      "renewal_from": 1796096400,
+      "renewal_review_days": 10.0,
+      "renewal_until": 1796110800,
+      "scope_proof": "signed-handbook",
+      "sections": [
+        {
+          "heading": "WP-2026-007 旧附约 期限",
+          "start": 2,
+          "end": 54
+        }
+      ],
+      "signed": true,
+      "supersedes": [],
+      "territory": "domestic",
+      "territory_group": "field-log",
+      "text": "  作品编号 WP-2026-007（asset-wp-007）旧附约期限：续期六个月，自书面批准之日起算。\n  CT-ANNEX-OLD 已签旧附约期限条款。"
+    },
+    {
+      "affiliated_archive": "image_licensing-satellite",
+      "agreement": "CT-ANNEX-OLD",
+      "allowed_copies": 5000.0,
+      "answer_key": "周启明",
+      "approved": true,
+      "area": "photographs",
+      "asset_reference": "asset-wp-007",
+      "clause_family": "credit",
+      "contract_use_pct": 65.0,
+      "counterparties": [
+        "wn-registry"
+      ],
+      "default_walk_m": 145,
+      "deny_readers": [],
+      "duration_months": 6.0,
+      "edition": 1,
+      "grants": [
+        "public"
+      ],
+      "id": "wn-old-credit",
+      "image_license_term_facets": [
+        "work-number-renewal",
+        "asset-wp-007",
+        "credit"
+      ],
+      "image_license_term_group": "wn-old-annex",
+      "image_license_term_live_from": 1796013600,
+      "image_license_term_live_until": 1796121600,
+      "image_license_term_publisher": "operations",
+      "image_license_term_terms": [
+        "WP-2026-007",
+        "work number renewal",
+        "credit"
+      ],
+      "licence_state": "open",
+      "license_heading": "WP-2026-007 · CT-ANNEX-OLD · credit",
+      "location": [
+        125,
+        35
+      ],
+      "permitted_use": "credit",
+      "plan_renewal_batch": "readings-1",
+      "plan_renewal_updated_at": 1796099930,
+      "public_excerpt": true,
+      "publication": "signed-handbook",
+      "purposes": [
+        "print"
+      ],
+      "readers": [],
+      "recorded_at": 1796099400,
+      "renewal_from": 1796096400,
+      "renewal_review_days": 10.0,
+      "renewal_until": 1796110800,
+      "scope_proof": "signed-handbook",
+      "sections": [
+        {
+          "heading": "WP-2026-007 旧附约 署名",
+          "start": 2,
+          "end": 67
+        }
+      ],
+      "signed": true,
+      "supersedes": [],
+      "territory": "domestic",
+      "territory_group": "publisher-register",
+      "text": "  作品编号 WP-2026-007（asset-wp-007）旧附约署名：每版须标注「© 2018 市档案馆 · 摄影师 周启明」。\n  CT-ANNEX-OLD 已签旧附约署名条款，署名与新主合同不同。"
+    }
+  ]
+}
